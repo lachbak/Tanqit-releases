@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "versionCode": 5,
-  "apk": "Tanqit-1.2.0.apk",
-  "url": "https://raw.githubusercontent.com/lachbak/Tanqit-releases/main/apk/Tanqit-1.2.0.apk",
-  "size": 1168629,
-  "sha256": "b695f923c2315226c1575f272e088e0e3073ca1817f8f5bd2eda218c1fc1b81c",
-  "notes": "• البحث عن أي تلميذ في كل الأقسام، مع بطاقة تعرض نقاطه ومعدله وترتيبه وتقديره، وتعديل نقاطه بضغطة.\n• صفحة «الدعم والتواصل»: واتساب، البريد، LinkedIn، اقتراح ميزة، الإبلاغ عن مشكلة.\n• عند اختيار ملف لا تظهر إلا ملفات Excel.\n• تحليل PDF أوضح: خلاصة في الصفحة الأولى، وأفواج المعالجة والإثراء المقترحة لكل قسم.\n• التصميم الجديد المستوحى من ورقة الامتحان المربعة."
+  "version": "1.3.0",
+  "versionCode": 6,
+  "apk": "Tanqit-1.3.0.apk",
+  "url": "https://raw.githubusercontent.com/lachbak/Tanqit-releases/main/apk/Tanqit-1.3.0.apk",
+  "size": 476405,
+  "sha256": "ea1eba15ba5582d9d9635856a15302093da69a7c460c5431249e44da695937ff",
+  "notes": "• تشفير الكود وواجهة الويب لحماية التطبيق من الهندسة العكسية.\n• حجم أصغر وبدء أسرع."
 }
