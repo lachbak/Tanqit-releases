@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "versionCode": 3,
-  "apk": "Tanqit-1.1.1.apk",
-  "url": "https://raw.githubusercontent.com/lachbak/Tanqit-releases/main/apk/Tanqit-1.1.1.apk",
+  "version": "1.1.2",
+  "versionCode": 4,
+  "apk": "Tanqit-1.1.2.apk",
+  "url": "https://raw.githubusercontent.com/lachbak/Tanqit-releases/main/apk/Tanqit-1.1.2.apk",
   "size": 1152245,
-  "sha256": "8d3e9d30a3cae01c6bdc3e7e73694ebb81dc11c302fbf0adc2e7ea0b31f1b9c6",
-  "notes": "• إزالة الاسم المكتوب كعلامة مائية خلف صفحات ملفات PDF التحليلية.\n• زر «مشاركة التطبيق» في الصفحة الرئيسية والإعدادات: يرسل رابطا يحمّل آخر إصدار مباشرة."
+  "sha256": "b772e083cc99346966cf022cdd22e1d5a5eb28b89917af7e574bc6314d833c67",
+  "notes": "• تنبيه بالإصدار الجديد عند كل فتح للتطبيق (يظهر بعد إغلاق أي نافذة أخرى).\n• إزالة الاسم المكتوب كعلامة مائية خلف صفحات ملفات PDF التحليلية.\n• زر «مشاركة التطبيق» في الصفحة الرئيسية والإعدادات: يرسل رابطا يحمّل آخر إصدار مباشرة."
 }
